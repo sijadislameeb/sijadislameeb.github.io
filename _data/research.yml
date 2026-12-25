@@ -1,0 +1,29 @@
+themes:
+  - id: invasion-genomics
+    title: "Invasion and Population Genomics"
+    short_desc: "Introduction history, population connectivity, gene flow, hybridization, and genomic variation."
+    status: "Ongoing doctoral research"
+    url: "/research/invasion-genomics/"
+    focus_areas:
+      - "Introduction history"
+      - "Population connectivity and gene flow"
+      - "Hybridization"
+      - "Environmental contamination and genomic variation"
+  - id: conservation-genomics
+    title: "Wildlife and Conservation Genomics"
+    short_desc: "Genetic diversity, population structure, and applied genomic approaches for wildlife conservation."
+    status: "Ongoing & future directions"
+    url: "/research/conservation-genomics/"
+    focus_areas:
+      - "Genetic diversity and population structure"
+      - "Wildlife conservation applications"
+  - id: molecular-biodiversity
+    title: "Molecular Biodiversity and Systematics"
+    short_desc: "DNA barcoding, molecular phylogenetics, species identification, and wildlife/seafood authentication."
+    status: "Published research & ongoing interests"
+    url: "/research/molecular-biodiversity/"
+    focus_areas:
+      - "DNA barcoding"
+      - "Molecular phylogenetics"
+      - "Species identification"
+      - "Wildlife and seafood authentication"

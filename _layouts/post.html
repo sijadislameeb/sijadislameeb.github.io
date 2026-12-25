@@ -1,0 +1,123 @@
+---
+layout: default
+---
+<p class="crumb">
+  <a href="{{ '/' | relative_url }}">Home</a>
+  <span aria-hidden="true">›</span>
+  <a href="{{ '/beyond-the-lab/' | relative_url }}">{{ site.blog.title }}</a>
+  <span aria-hidden="true">›</span>
+  <span>Article</span>
+</p>
+
+<article>
+  <header class="post-header">
+    <div class="post-meta">
+      {% if page.category %}<span class="post-cat">{{ page.category }}</span>{% endif %}
+      <span>{{ page.date | date: "%B %-d, %Y" }}</span>
+      <span>By {{ page.author | default: site.author.name }}</span>
+      {% assign words = content | number_of_words %}
+      {% assign mins = words | divided_by: 200 | plus: 1 %}
+      <span>{{ page.read_time | default: mins }} min read</span>
+    </div>
+    <h1 class="title">{{ page.title }}</h1>
+    {% if page.subtitle %}
+      <p class="lede">{{ page.subtitle }}</p>
+    {% endif %}
+    {% if page.tags and page.tags.size > 0 %}
+      <div class="post-tags">
+        {% for tag in page.tags %}
+          <span class="tag">{{ tag }}</span>
+        {% endfor %}
+      </div>
+    {% endif %}
+  </header>
+
+  {% if page.image %}
+    <figure class="post-figure">
+      <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}" loading="lazy">
+      {% if page.image_credit %}
+        <figcaption>
+          {% if page.image_source_url %}<a href="{{ page.image_source_url }}" target="_blank" rel="noopener">{{ page.image_credit }}</a>{% else %}{{ page.image_credit }}{% endif %}{% if page.image_license %} · {{ page.image_license }}{% endif %}.
+        </figcaption>
+      {% endif %}
+    </figure>
+  {% endif %}
+
+  <div class="post-content">
+    {{ content }}
+  </div>
+
+  {% if page.takeaway %}
+    <aside class="post-takeaway" aria-label="Key scientific takeaway">
+      <strong>Key scientific takeaway</strong>
+      <p style="margin:0;">{{ page.takeaway }}</p>
+    </aside>
+  {% endif %}
+
+  {% if page.references and page.references.size > 0 %}
+    <section aria-labelledby="references-heading">
+      <h2 id="references-heading">References &amp; Further Reading</h2>
+      <ol class="references-list">
+        {% for ref in page.references %}
+          <li>
+            {{ ref.citation }}
+            {% if ref.doi %}
+              <a href="https://doi.org/{{ ref.doi }}" target="_blank" rel="noopener">DOI: {{ ref.doi }}</a>
+            {% elsif ref.url %}
+              <a href="{{ ref.url }}" target="_blank" rel="noopener">Link</a>
+            {% endif %}
+          </li>
+        {% endfor %}
+      </ol>
+    </section>
+  {% endif %}
+
+  {% assign share_url = page.url | absolute_url | uri_escape %}
+  {% assign share_title = page.title | uri_escape %}
+  <div class="share-row" aria-label="Share this article">
+    <span class="faint">Share:</span>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ share_url }}" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url={{ share_url }}&text={{ share_title }}" target="_blank" rel="noopener">X / Twitter</a>
+    <a href="mailto:?subject={{ share_title }}&body={{ share_url }}">Email</a>
+    <button type="button" class="chrome-btn" style="height:26px;padding:0 8px;font-size:10.5px;" data-copy-text="{{ page.url | absolute_url }}">Copy link</button>
+  </div>
+
+  {% if page.previous or page.next %}
+    <nav class="post-nav" aria-label="Adjacent articles">
+      <div>
+        {% if page.previous %}
+          <a href="{{ page.previous.url | relative_url }}">
+            <span class="nav-label">← Previous article</span>
+            <span class="nav-title">{{ page.previous.title }}</span>
+          </a>
+        {% endif %}
+      </div>
+      <div>
+        {% if page.next %}
+          <a href="{{ page.next.url | relative_url }}" class="next">
+            <span class="nav-label">Next article →</span>
+            <span class="nav-title">{{ page.next.title }}</span>
+          </a>
+        {% endif %}
+      </div>
+    </nav>
+  {% endif %}
+
+  {% assign related = site.posts | where_exp: "p", "p.url != page.url" %}
+  {% if related.size > 0 %}
+    <section aria-labelledby="related-heading" style="margin-top:36px;">
+      <h2 id="related-heading">More from {{ site.blog.title }}</h2>
+      <ul class="post-list">
+        {% for post in related limit: 3 %}
+          <li class="post-card" style="padding:14px 0;">
+            <div class="post-meta">
+              {% if post.category %}<span class="post-cat">{{ post.category }}</span>{% endif %}
+              <span>{{ post.date | date: "%B %-d, %Y" }}</span>
+            </div>
+            <h3 style="font-size:1.04rem;margin:0;"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+          </li>
+        {% endfor %}
+      </ul>
+    </section>
+  {% endif %}
+</article>

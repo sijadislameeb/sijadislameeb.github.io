@@ -1,0 +1,27 @@
+# Data and Tools — only verified PUBLIC GitHub repositories are linked.
+# Private or local-only repositories are intentionally omitted from public links
+# until visibility is confirmed.
+
+categories:
+  - name: "Population Genomics & Phylogenetics"
+    items:
+      - name: "Phylogenetics"
+        url: "https://github.com/sijadislameeb/Phylogenetics"
+        status: "Public GitHub repository"
+        description: "Phylogenetics and comparative evolutionary analyses compiled during PhD training at Texas A&M University."
+  - name: "Bioinformatics Workflows & Tutorials"
+    items:
+      - name: "Population Genomics & RAD-seq Pipelines"
+        url: ""
+        status: "Core methods"
+        description: "Reproducible command-line workflows utilizing Stacks, PLINK, ADMIXTURE, and R for reduced-representation sequencing, filtering, population structure, and genetic diversity analysis."
+      - name: "DNA Barcoding & Molecular Systematics"
+        url: ""
+        status: "Core methods"
+        description: "Sequence curation, BLAST/BOLD identification, phylogenetic tree construction in MEGA, and NCBI GenBank submission practices supporting published biodiversity studies."
+  - name: "Public Datasets & Reference Records"
+    items:
+      - name: "NCBI GenBank & Published Barcodes"
+        url: "/publications/"
+        status: "Available via publications"
+        description: "Molecular reference sequences (COI and 16S rRNA) generated from Bangladesh invertebrate biodiversity studies are documented within the linked peer-reviewed articles."

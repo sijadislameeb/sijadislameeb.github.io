@@ -1,0 +1,42 @@
+---
+layout: null
+permalink: /search-index.json
+---
+[
+  {% assign first = true %}
+  {% for p in site.pages %}
+    {% if p.title and p.search_exclude != true and p.url != '/404.html' and p.url != '/search-index.json' and p.url != '/sitemap.xml' and p.url != '/robots.txt' and p.url != '/llms.txt' and p.url != '/feed.xml' %}
+      {% unless p.url contains '/assets/' %}
+      {% unless first %},{% endunless %}{% assign first = false %}
+      {
+        "title": {{ p.title | jsonify }},
+        "category": {{ p.eyebrow | default: "Page" | jsonify }},
+        "url": {{ p.url | relative_url | jsonify }},
+        "content": {{ p.lede | default: p.description | default: "" | strip_html | strip_newlines | jsonify }},
+        "tags": ""
+      }
+      {% endunless %}
+    {% endif %}
+  {% endfor %}
+  {% for post in site.posts %}
+    {% unless first %},{% endunless %}{% assign first = false %}
+    {
+      "title": {{ post.title | jsonify }},
+      "category": "Beyond the Lab",
+      "url": {{ post.url | relative_url | jsonify }},
+      "content": {{ post.subtitle | default: post.excerpt | strip_html | strip_newlines | jsonify }},
+      "tags": {{ post.tags | join: " " | jsonify }}
+    }
+  {% endfor %}
+  {% for pub in site.data.publications.articles %}
+    {% assign pub_authors_str = pub.authors | join: ", " %}
+    {% unless first %},{% endunless %}{% assign first = false %}
+    {
+      "title": {{ pub.title | jsonify }},
+      "category": "Publication ({{ pub.year }})",
+      "url": "/publications/#{{ pub.id }}",
+      "content": {{ pub.journal | append: " — " | append: pub_authors_str | jsonify }},
+      "tags": {{ pub.doi | default: "" | jsonify }}
+    }
+  {% endfor %}
+]

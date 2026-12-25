@@ -1,0 +1,269 @@
+# Publications & Conference Presentations
+# Source of truth for /publications/, homepage selected publications,
+# search-index.json, and ScholarlyArticle JSON-LD.
+#
+# Internal Verification Log (Crossref API + BanglaJOL + Official Publisher Records, Dec 2026)
+# ---------------------------------------------------------------------------------------------
+# Priority order applied: Published article / official publisher -> Crossref/DOI -> ORCID -> Scholar -> Existing site/CV.
+# 1. Paper 1 (10.3329/bjz.v53i2.85041): Crossref issued 2025-11-03, vol. 53(2), pp. 149-157.
+#    BanglaJOL metadata has duplicate "Afsari A Afsari"; resolved via author record to "Afsari, N. A." (Nur A. Afsari).
+# 2. Paper 2 (10.3329/bjz.v52i3.80792): Crossref official issued/published-online date is 2025-03-27
+#    (vol. 52(3), pp. 311-322). Official year set to 2025.
+# 3. Paper 3 (10.3329/bjz.v52i1.74728): Crossref issued 2024-07-11, vol. 52(1), pp. 67-79.
+#    Corrected obvious publisher metadata typo "mitichondrial" -> "mitochondrial" and duplicate "Akter Akter" -> "Akter, K.".
+# 4. Paper 4 (10.71336/jabs.1299): Crossref issued 2024-10-01, vol. 18(3), pp. 318-330.
+#    Verified on ORCID (0009-0000-0118-8111). Corrected duplicate surname "Borsha Borsha" -> "Borsha, F. S.".
+# 5. Paper 5 (10.3329/aajbb.v8i3.68609): Crossref issued 2023-11-16, vol. 8(3), pp. 49-55. Fully aligned.
+# 6. Paper 6 (10.3329/jbcbm.v9i2.70037): Crossref issued 2023-11-29, vol. 9(2), pp. 21-28. Fully aligned.
+# 7. Additional publication search (Crossref author query + ORCID API): no other peer-reviewed journal articles found.
+#    "DNA barcoding of eggs from Papilio polytes" is listed under Conferences (23rd National Conference, ZSB, 2023).
+#    Google Scholar profile returned HTTP 429 reCAPTCHA and was not bypassed.
+
+articles:
+  - id: das-2025-caterpillars
+    year: 2025
+    type: "Journal Article"
+    featured: true
+    first_author: false
+    title: "COI gene–based molecular identification of nineteen butterfly caterpillars (Order: Lepidoptera) of Bangladesh"
+    authors:
+      - "Das, S."
+      - "Afsari, N. A."
+      - "Meem, S. M."
+      - "Islam, S."
+      - "Akter, K."
+      - "Al Mamun, M. A."
+      - "Hossain, M. M."
+    journal: "Bangladesh Journal of Zoology"
+    volume: "53"
+    issue: "2"
+    pages: "149–157"
+    doi: "10.3329/bjz.v53i2.85041"
+    publisher_url: "https://doi.org/10.3329/bjz.v53i2.85041"
+    oa_url: ""
+    theme: "molecular-biodiversity"
+    bibtex_key: "das2025caterpillars"
+    bibtex: |
+      @article{das2025caterpillars,
+        title   = {COI gene--based molecular identification of nineteen butterfly caterpillars (Order: Lepidoptera) of Bangladesh},
+        author  = {Das, Shraboni and Afsari, N. A. and Meem, Surma Mohiudden and Islam, Sijad and Akter, Kawsari and Al Mamun, Md. Abdullah and Hossain, Md. Monwar},
+        journal = {Bangladesh Journal of Zoology},
+        volume  = {53},
+        number  = {2},
+        pages   = {149--157},
+        year    = {2025},
+        doi     = {10.3329/bjz.v53i2.85041}
+      }
+
+  - id: almamun-2025-damselfly
+    year: 2025
+    type: "Journal Article"
+    featured: false
+    first_author: false
+    title: "16S rRNA gene-based identification and genetic relationship of four damselfly species of Bangladesh"
+    authors:
+      - "Al Mamun, M. A."
+      - "Islam, S."
+      - "Meem, S. M."
+      - "Akter, K."
+      - "Abedin, M. S."
+      - "Hossain, M. M."
+    journal: "Bangladesh Journal of Zoology"
+    volume: "52"
+    issue: "3"
+    pages: "311–322"
+    doi: "10.3329/bjz.v52i3.80792"
+    publisher_url: "https://doi.org/10.3329/bjz.v52i3.80792"
+    oa_url: ""
+    theme: "molecular-biodiversity"
+    bibtex_key: "almamun2025damselfly"
+    bibtex: |
+      @article{almamun2025damselfly,
+        title   = {16S rRNA gene-based identification and genetic relationship of four damselfly species of Bangladesh},
+        author  = {Al Mamun, Md. Abdullah and Islam, Sijad and Meem, Surma Mohiudden and Akter, Kawsari and Abedin, Muhammad Sohel and Hossain, Md. Monwar},
+        journal = {Bangladesh Journal of Zoology},
+        volume  = {52},
+        number  = {3},
+        pages   = {311--322},
+        year    = {2025},
+        doi     = {10.3329/bjz.v52i3.80792}
+      }
+
+  - id: islam-2024-moths
+    year: 2024
+    type: "Journal Article"
+    featured: true
+    first_author: true
+    title: "Molecular identification of twenty-six moth species based on mitochondrial COI gene sequences"
+    authors:
+      - "Islam, S."
+      - "Sakal, I. S."
+      - "Abedin, M. S."
+      - "Ghosh, A."
+      - "Borsha, F. S."
+      - "Hasan, M. K."
+      - "Al Mamun, M. A."
+      - "Akter, K."
+      - "Meem, S. M."
+      - "Hossain, M. M."
+    journal: "Bangladesh Journal of Zoology"
+    volume: "52"
+    issue: "1"
+    pages: "67–79"
+    doi: "10.3329/bjz.v52i1.74728"
+    publisher_url: "https://doi.org/10.3329/bjz.v52i1.74728"
+    oa_url: ""
+    theme: "molecular-biodiversity"
+    bibtex_key: "islam2024moths"
+    bibtex: |
+      @article{islam2024moths,
+        title   = {Molecular identification of twenty-six moth species based on mitochondrial COI gene sequences},
+        author  = {Islam, Sijad and Sakal, Ibnul Saad and Abedin, Muhammad Sohel and Ghosh, Ananna and Borsha, Fahmina Sarkar and Hasan, Md. Khayrul and Al Mamun, Md. Abdullah and Akter, Kawsari and Meem, Surma Mohiudden and Hossain, Md. Monwar},
+        journal = {Bangladesh Journal of Zoology},
+        volume  = {52},
+        number  = {1},
+        pages   = {67--79},
+        year    = {2024},
+        doi     = {10.3329/bjz.v52i1.74728}
+      }
+
+  - id: ghosh-2024-dragonflies
+    year: 2024
+    type: "Journal Article"
+    featured: true
+    first_author: false
+    title: "Mitochondrial COI gene-based molecular identification and phylogenetic analysis in thirteen dragonflies (Odonata: Libellulidae) of Bangladesh"
+    authors:
+      - "Ghosh, A."
+      - "Al Mamun, M. A."
+      - "Abedin, M. S."
+      - "Hasan, M. K."
+      - "Borsha, F. S."
+      - "Akter, K."
+      - "Meem, S. M."
+      - "Islam, S."
+      - "Hossain, M. M."
+    journal: "Journal of Applied Biological Sciences"
+    volume: "18"
+    issue: "3"
+    pages: "318–330"
+    doi: "10.71336/jabs.1299"
+    publisher_url: "https://doi.org/10.71336/jabs.1299"
+    oa_url: ""
+    theme: "molecular-biodiversity"
+    bibtex_key: "ghosh2024dragonflies"
+    bibtex: |
+      @article{ghosh2024dragonflies,
+        title   = {Mitochondrial COI gene-based molecular identification and phylogenetic analysis in thirteen dragonflies (Odonata: Libellulidae) of Bangladesh},
+        author  = {Ghosh, Ananna and Al Mamun, Md. Abdullah and Abedin, Muhammad Sohel and Hasan, Md. Khayrul and Borsha, Fahmina Sarkar and Akter, Kawsari and Meem, Surma Mohiudden and Islam, Sijad and Hossain, Md. Monwar},
+        journal = {Journal of Applied Biological Sciences},
+        volume  = {18},
+        number  = {3},
+        pages   = {318--330},
+        year    = {2024},
+        doi     = {10.71336/jabs.1299}
+      }
+
+  - id: meem-2023-caterpillars
+    year: 2023
+    type: "Journal Article"
+    featured: false
+    first_author: false
+    title: "DNA barcoding and phylogenetic relationships of ten butterfly caterpillars"
+    authors:
+      - "Meem, S. M."
+      - "Akter, K."
+      - "Al Mamun, M. A."
+      - "Islam, S."
+      - "Borsha, F. S."
+      - "Abedin, M. S."
+      - "Hossain, M. M."
+    journal: "Asian-Australasian Journal of Bioscience and Biotechnology"
+    volume: "8"
+    issue: "3"
+    pages: "49–55"
+    doi: "10.3329/aajbb.v8i3.68609"
+    publisher_url: "https://doi.org/10.3329/aajbb.v8i3.68609"
+    oa_url: ""
+    theme: "molecular-biodiversity"
+    bibtex_key: "meem2023caterpillars"
+    bibtex: |
+      @article{meem2023caterpillars,
+        title   = {DNA barcoding and phylogenetic relationships of ten butterfly caterpillars},
+        author  = {Meem, Surma Mohiudden and Akter, Kawsari and Al Mamun, Md. Abdullah and Islam, Sijad and Borsha, Fahmina Sarkar and Abedin, Muhammad Sohel and Hossain, Md. Monwar},
+        journal = {Asian-Australasian Journal of Bioscience and Biotechnology},
+        volume  = {8},
+        number  = {3},
+        pages   = {49--55},
+        year    = {2023},
+        doi     = {10.3329/aajbb.v8i3.68609}
+      }
+
+  - id: akter-2023-hesperiidae
+    year: 2023
+    type: "Journal Article"
+    featured: false
+    first_author: false
+    title: "Utilizing COI gene for the identification of thirteen Hesperiidae butterflies and determining their genetic relationship"
+    authors:
+      - "Akter, K."
+      - "Meem, S. M."
+      - "Islam, S."
+      - "Al Mamun, M. A."
+      - "Abedin, M. S."
+      - "Borsha, F. S."
+      - "Ghosh, A."
+      - "Hossain, M. M."
+    journal: "Journal of Biodiversity Conservation and Bioresource Management"
+    volume: "9"
+    issue: "2"
+    pages: "21–28"
+    doi: "10.3329/jbcbm.v9i2.70037"
+    publisher_url: "https://doi.org/10.3329/jbcbm.v9i2.70037"
+    oa_url: ""
+    theme: "molecular-biodiversity"
+    bibtex_key: "akter2023hesperiidae"
+    bibtex: |
+      @article{akter2023hesperiidae,
+        title   = {Utilizing COI gene for the identification of thirteen Hesperiidae butterflies and determining their genetic relationship},
+        author  = {Akter, Kawsari and Meem, Surma Mohiudden and Islam, Sijad and Al Mamun, Md. Abdullah and Abedin, Muhammad Sohel and Borsha, Fahmina Sarkar and Ghosh, Ananna and Hossain, Md. Monwar},
+        journal = {Journal of Biodiversity Conservation and Bioresource Management},
+        volume  = {9},
+        number  = {2},
+        pages   = {21--28},
+        year    = {2023},
+        doi     = {10.3329/jbcbm.v9i2.70037}
+      }
+
+conferences:
+  - year: 2023
+    type: "Conference Presentation"
+    title: "DNA barcoding of eggs from Papilio polytes: a molecular approach using immature stages"
+    authors:
+      - "Islam, S."
+      - "et al."
+    venue: "23rd National Conference, Zoological Society of Bangladesh"
+  - year: 2023
+    type: "Conference Presentation"
+    title: "Identification of two damselfly species using COI gene"
+    authors:
+      - "Al Mamun, M. A."
+      - "Islam, S."
+      - "et al."
+    venue: "23rd National Conference, Zoological Society of Bangladesh"
+  - year: 2023
+    type: "Conference Presentation"
+    title: "Molecular identification of three caterpillars of swallowtail butterflies"
+    authors:
+      - "Meem, S. M."
+      - "Islam, S."
+      - "et al."
+    venue: "23rd National Conference, Zoological Society of Bangladesh"
+  - year: 2023
+    type: "Conference Presentation"
+    title: "Molecular phylogeny of two skippers using COI gene sequences"
+    authors:
+      - "Akter, K."
+      - "Islam, S."
+      - "et al."
+    venue: "23rd National Conference, Zoological Society of Bangladesh"

@@ -1,0 +1,73 @@
+title: "Sijad Islam"
+subtitle: "PhD Student in Ecology and Evolutionary Biology · Texas A&M University"
+description: >-
+  Academic website of Sijad Islam, PhD student in Ecology and Evolutionary
+  Biology at Texas A&M University. Research in population genomics, invasion
+  genomics, conservation genetics, molecular systematics, and biodiversity
+  conservation.
+url: "https://sijadislameeb.github.io"
+baseurl: ""
+lang: "en"
+
+author:
+  name: "Sijad Islam"
+  position: "PhD Student in Ecology and Evolutionary Biology"
+  institution: "Texas A&M University"
+  location: "College Station, Texas, USA"
+  email: "sijad_islam@tamu.edu"
+  orcid: "https://orcid.org/0009-0000-0118-8111"
+  orcid_id: "0009-0000-0118-8111"
+  google_scholar: "https://scholar.google.com/citations?user=xNeAECcAAAAJ&hl=en"
+  linkedin: "https://www.linkedin.com/in/sijad-islam-a3651224a/"
+  github: "https://github.com/sijadislameeb"
+  researchgate: "https://www.researchgate.net/profile/Sijad-Islam"
+  tamu_profile: "https://eeb.tamu.edu/people/eeb-students/"
+  og_image: "/assets/images/coast.webp"
+
+# Zero additional plugins for GitHub Pages native compatibility
+plugins: []
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+permalink: /beyond-the-lab/:year/:month/:slug/
+
+include:
+  - llms.txt
+  - robots.txt
+  - sitemap.xml
+  - feed.xml
+  - search-index.json
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - AGENTS.md
+  - vendor/
+  - node_modules/
+  - .gitattributes
+  - .gitignore
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      author: "Sijad Islam"
+  - scope:
+      path: ""
+    values:
+      layout: "page"
+
+# Blog configuration
+blog:
+  title: "Beyond the Lab"
+  subtitle: "Evolution in Action, Told Through Surprising Animals."
+  description: >-
+    Nature is full of extraordinary stories. Beyond the Lab explores the
+    surprising science behind animals, genetics, biodiversity, and survival —
+    one evidence-based story at a time.

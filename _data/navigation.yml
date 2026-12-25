@@ -1,0 +1,38 @@
+primary:
+  - id: home
+    title: "Home"
+    url: "/"
+  - id: about
+    title: "About"
+    url: "/about/"
+  - id: research
+    title: "Research"
+    url: "/research/"
+    children:
+      - title: "Invasion & Population Genomics"
+        url: "/research/invasion-genomics/"
+      - title: "Wildlife & Conservation Genomics"
+        url: "/research/conservation-genomics/"
+      - title: "Molecular Biodiversity & Systematics"
+        url: "/research/molecular-biodiversity/"
+  - id: publications
+    title: "Publications"
+    url: "/publications/"
+  - id: teaching
+    title: "Teaching & Mentoring"
+    url: "/teaching/"
+  - id: tools
+    title: "Data & Tools"
+    url: "/data-and-tools/"
+  - id: blog
+    title: "Beyond the Lab"
+    url: "/beyond-the-lab/"
+  - id: news
+    title: "News & Updates"
+    url: "/news/"
+  - id: cv
+    title: "CV"
+    url: "/cv/"
+  - id: contact
+    title: "Contact"
+    url: "/contact/"

@@ -1,0 +1,38 @@
+---
+layout: null
+permalink: /llms.txt
+---
+# {{ site.author.name }}
+
+> {{ site.author.position }}, {{ site.author.institution }}, {{ site.author.location }}.
+
+Research areas: population genomics, invasion genomics, conservation genetics, evolutionary biology, molecular systematics, and biodiversity conservation.
+
+## Profiles
+- Email: {{ site.author.email }}
+- Google Scholar: {{ site.author.google_scholar }}
+- ORCID: {{ site.author.orcid }}
+- GitHub: {{ site.author.github }}
+- LinkedIn: {{ site.author.linkedin }}
+
+## Pages
+- [Home]({{ '/' | absolute_url }}): Research-centered academic homepage.
+- [About]({{ '/about/' | absolute_url }}): Biography, education, and research interests.
+- [Research]({{ '/research/' | absolute_url }}): Invasion & population genomics, wildlife & conservation genomics, and molecular biodiversity & systematics.
+- [Publications]({{ '/publications/' | absolute_url }}): Peer-reviewed articles and conference presentations with DOIs.
+- [Teaching & Mentoring]({{ '/teaching/' | absolute_url }}): Teaching assistantships and mentoring history.
+- [Data & Tools]({{ '/data-and-tools/' | absolute_url }}): Computational biology repositories and reproducible workflows.
+- [Beyond the Lab]({{ '/beyond-the-lab/' | absolute_url }}): Science communication blog — Evolution in Action, Told Through Surprising Animals.
+- [News & Updates]({{ '/news/' | absolute_url }}): Academic milestones and updates.
+- [CV]({{ '/cv/' | absolute_url }}): Structured academic curriculum vitae.
+- [Contact]({{ '/contact/' | absolute_url }}): Institutional contact information.
+
+## Peer-Reviewed Publications
+{% for pub in site.data.publications.articles %}
+- {{ pub.authors | join: ", " }} ({{ pub.year }}). {{ pub.title }}. *{{ pub.journal }}*, {{ pub.volume }}({{ pub.issue }}), {{ pub.pages }}.{% if pub.doi %} https://doi.org/{{ pub.doi }}{% endif %}
+{% endfor %}
+
+## Beyond the Lab Articles
+{% for post in site.posts %}
+- [{{ post.title }}]({{ post.url | absolute_url }}) ({{ post.date | date: "%Y-%m-%d" }}) — {{ post.subtitle }}
+{% endfor %}
