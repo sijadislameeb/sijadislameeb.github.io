@@ -49,4 +49,5 @@ For requested improvements, follow the full lifecycle independently:
 ## 5. Architecture & Quality Assurance
 - Keep content separated from layout code (`_config.yml`, `_data/*.yml`, `_posts/*.md`, `_layouts/`, `_includes/`, `assets/`).
 - Maintain semantic HTML, keyboard navigation, responsive desktop/tablet/mobile layouts, WCAG AA contrast in light & dark modes, SEO metadata, JSON-LD, `sitemap.xml`, `robots.txt`, `llms.txt`, `feed.xml`, and `search-index.json`.
+- Preserve `google_site_verification` in `_config.yml` (and the rendered `<meta name="google-site-verification">` tag in `_includes/head.html`) permanently.
 - Test changes with a real Jekyll build and browser checks (desktop/mobile, light/dark, search, filters, PDF download, links) before presenting for approval.

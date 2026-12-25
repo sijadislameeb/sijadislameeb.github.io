@@ -25,8 +25,8 @@ author:
   og_image: "/assets/images/sijad-islam-lab.jpg"
   og_image_alt: "Sijad Islam conducting laboratory research."
 
-# Optional Google Search Console HTML tag verification token
-google_site_verification: ""
+# Google Search Console HTML tag verification token (preserve permanently)
+google_site_verification: "XYaDiGzvEkpCg83TLoT5RA81GqnDnUwfg3LBbgrginY"
 
 # Zero additional plugins for GitHub Pages native compatibility
 plugins: []
