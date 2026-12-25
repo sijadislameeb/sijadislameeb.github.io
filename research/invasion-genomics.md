@@ -8,6 +8,7 @@ eyebrow: "Research Theme · Ongoing Doctoral Work"
 lede: "Understanding introduction history, population connectivity, gene flow, hybridization, and genomic variation in marine biological invasions."
 description: "Doctoral research by Sijad Islam on invasion and population genomics, gene flow, and hybridization in supralittoral isopods (Ligia exotica)."
 permalink: /research/invasion-genomics/
+last_modified_at: 2026-12-25
 ---
 
 <p><span class="status-tag ongoing">Ongoing doctoral research</span></p>

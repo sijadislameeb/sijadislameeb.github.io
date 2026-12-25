@@ -5,6 +5,7 @@ eyebrow: "Instruction & Student Mentoring"
 lede: "Graduate teaching assistantships at Texas A&M University and prior undergraduate mentoring and biology instruction in Bangladesh."
 description: "Teaching assistantships (BIOL 112, BIOL 403) at Texas A&M University and undergraduate mentoring experience of Sijad Islam."
 permalink: /teaching/
+last_modified_at: 2026-12-25
 ---
 
 ## Texas A&amp;M University

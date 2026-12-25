@@ -5,6 +5,7 @@ eyebrow: "Milestones · Publications · Teaching · Outreach"
 lede: "Academic updates, publications, teaching activities, leadership roles, and science communication."
 description: "News, publications, teaching updates, and academic milestones from Sijad Islam at Texas A&M University."
 permalink: /news/
+last_modified_at: 2026-12-25
 ---
 
 {% for entry in site.data.news.entries %}

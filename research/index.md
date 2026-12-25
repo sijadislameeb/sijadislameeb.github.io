@@ -5,6 +5,7 @@ eyebrow: "Research Program"
 lede: "Investigating biological invasions, genetic connectivity, and biodiversity using molecular ecology, population genomics, and phylogenetic systematics."
 description: "Research program of Sijad Islam at Texas A&M University: invasion and population genomics, wildlife conservation genomics, and molecular systematics."
 permalink: /research/
+last_modified_at: 2026-12-25
 ---
 
 My research spans three connected areas linking evolutionary processes, conservation applications, and biodiversity documentation. Each section clearly distinguishes **ongoing doctoral work**, **published research**, and **future research directions**.

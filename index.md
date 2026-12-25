@@ -4,6 +4,7 @@ title: "Home"
 description: "Sijad Islam, PhD Student in Ecology and Evolutionary Biology at Texas A&M University. Population genomics, invasion genomics, and conservation genetics."
 image: "/assets/images/sijad-islam-lab.jpg"
 image_alt: "Sijad Islam conducting laboratory research."
+last_modified_at: 2026-12-25
 ---
 <p class="crumb">
   <span class="tamu-tag">Texas A&amp;M University</span>

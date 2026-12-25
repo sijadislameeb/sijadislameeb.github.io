@@ -8,6 +8,7 @@ eyebrow: "Research Theme · Published Research & Ongoing Interests"
 lede: "Using DNA barcoding and molecular phylogenetics to identify species, resolve evolutionary relationships, and support biodiversity assessment and authentication."
 description: "Molecular biodiversity, DNA barcoding (COI, 16S rRNA), and systematics research by Sijad Islam."
 permalink: /research/molecular-biodiversity/
+last_modified_at: 2026-12-25
 ---
 
 <p><span class="status-tag published">Published research &amp; ongoing interests</span></p>

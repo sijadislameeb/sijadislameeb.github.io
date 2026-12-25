@@ -5,6 +5,7 @@ eyebrow: "Computational Biology · Workflows · Open Resources"
 lede: "Public repositories, reproducible bioinformatics workflows, and molecular datasets supporting evolutionary genomics and biodiversity research."
 description: "Public computational biology repositories, bioinformatics workflows, and molecular datasets from Sijad Islam."
 permalink: /data-and-tools/
+last_modified_at: 2026-12-25
 ---
 
 {% for cat in site.data.tools.categories %}

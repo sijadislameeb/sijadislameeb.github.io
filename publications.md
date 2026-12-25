@@ -5,6 +5,7 @@ eyebrow: "Peer-Reviewed Articles & Conference Presentations"
 lede: "Peer-reviewed journal articles and conference presentations verified against official publisher records, Crossref DOI metadata, and ORCID."
 description: "Peer-reviewed publications and conference presentations by Sijad Islam in DNA barcoding, molecular systematics, and evolutionary biology, with DOIs and BibTeX."
 permalink: /publications/
+last_modified_at: 2026-12-25
 ---
 
 <div class="profile-links-row" style="margin-bottom:18px;padding-bottom:16px;">

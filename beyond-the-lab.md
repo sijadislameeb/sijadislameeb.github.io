@@ -5,6 +5,7 @@ eyebrow: "Science Communication Blog"
 lede: "Evolution in Action, Told Through Surprising Animals."
 description: "Beyond the Lab — science communication blog by Sijad Islam exploring evolution, genetics, biodiversity, and conservation through evidence-based animal stories."
 permalink: /beyond-the-lab/
+last_modified_at: 2026-12-25
 ---
 
 <p>Nature is full of extraordinary stories. From cockroaches evolving resistance to insecticides to fish adapting to polluted waters, evolution is happening all around us. <em>Beyond the Lab</em> explores the surprising science behind animals, genetics, biodiversity, and survival — one evidence-based story at a time.</p>

@@ -8,8 +8,9 @@ permalink: /sitemap.xml
   {%- if p.url != '/404.html' and p.url != '/search-index.json' and p.url != '/sitemap.xml' and p.url != '/robots.txt' and p.url != '/llms.txt' and p.url != '/feed.xml' and p.url != '/assets/css/main.css' -%}
     {%- unless p.url contains '/assets/' %}
   <url>
-    <loc>{{ p.url | replace: 'index.html', '' | absolute_url }}</loc>
-    <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
+    <loc>{{ p.url | replace: 'index.html', '' | absolute_url }}</loc>{% if p.last_modified_at %}
+    <lastmod>{{ p.last_modified_at | date: "%Y-%m-%d" }}</lastmod>{% elsif p.date %}
+    <lastmod>{{ p.date | date: "%Y-%m-%d" }}</lastmod>{% endif %}
   </url>
     {%- endunless -%}
   {%- endif -%}
@@ -17,7 +18,7 @@ permalink: /sitemap.xml
 {%- for post in site.posts %}
   <url>
     <loc>{{ post.url | absolute_url }}</loc>
-    <lastmod>{{ post.last_modified_at | default: post.date | date_to_xmlschema }}</lastmod>
+    <lastmod>{{ post.last_modified_at | default: post.date | date: "%Y-%m-%d" }}</lastmod>
   </url>
 {%- endfor %}
 </urlset>
