@@ -2,29 +2,43 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 {% assign page_title = page.title | default: site.title %}
 {% if page.url == '/' %}
-  <title>{{ site.title }} — Ecology &amp; Evolutionary Biology</title>
+  <title>Sijad Islam | Ecology &amp; Evolutionary Biology | Texas A&amp;M University</title>
 {% else %}
   <title>{{ page_title }} | {{ site.title }}</title>
 {% endif %}
-{% assign meta_desc = page.description | default: page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 160 %}
+{% assign meta_desc = page.description | default: page.lede | default: page.subtitle | default: page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 160 %}
 <meta name="description" content="{{ meta_desc | escape }}">
+<meta name="author" content="{{ site.author.name }}">
+{% if page.url == '/404.html' %}
+<meta name="robots" content="noindex, follow">
+{% else %}
+<meta name="robots" content="index, follow">
+{% endif %}
+{% if site.google_site_verification and site.google_site_verification != "" %}
+<meta name="google-site-verification" content="{{ site.google_site_verification }}">
+{% endif %}
 <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
 
 <!-- Open Graph / Social -->
 <meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:locale" content="en_US">
 <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
-<meta property="og:title" content="{% if page.url == '/' %}{{ site.title }} — {{ site.subtitle }}{% else %}{{ page_title }} | {{ site.title }}{% endif %}">
+<meta property="og:title" content="{% if page.url == '/' %}Sijad Islam | Ecology &amp; Evolutionary Biology | Texas A&amp;M University{% else %}{{ page_title }} | {{ site.title }}{% endif %}">
 <meta property="og:description" content="{{ meta_desc | escape }}">
 <meta property="og:url" content="{{ page.url | replace: 'index.html', '' | absolute_url }}">
 {% if page.image %}
 <meta property="og:image" content="{{ page.image | absolute_url }}">
+<meta property="og:image:alt" content="{{ page.image_alt | default: page.title | escape }}">
 <meta name="twitter:image" content="{{ page.image | absolute_url }}">
+<meta name="twitter:image:alt" content="{{ page.image_alt | default: page.title | escape }}">
 {% elsif site.author.og_image %}
 <meta property="og:image" content="{{ site.author.og_image | absolute_url }}">
+<meta property="og:image:alt" content="{{ site.author.og_image_alt | default: site.author.name | escape }}">
 <meta name="twitter:image" content="{{ site.author.og_image | absolute_url }}">
+<meta name="twitter:image:alt" content="{{ site.author.og_image_alt | default: site.author.name | escape }}">
 {% endif %}
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{{ page_title }} | {{ site.title }}">
+<meta name="twitter:title" content="{% if page.url == '/' %}Sijad Islam | Ecology &amp; Evolutionary Biology | Texas A&amp;M University{% else %}{{ page_title }} | {{ site.title }}{% endif %}">
 <meta name="twitter:description" content="{{ meta_desc | escape }}">
 
 <!-- Favicons & Feed -->

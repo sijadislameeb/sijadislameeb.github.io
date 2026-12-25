@@ -6,6 +6,7 @@ parent_url: "/research/"
 breadcrumb: "Molecular Biodiversity & Systematics"
 eyebrow: "Research Theme · Published Research & Ongoing Interests"
 lede: "Using DNA barcoding and molecular phylogenetics to identify species, resolve evolutionary relationships, and support biodiversity assessment and authentication."
+description: "Molecular biodiversity, DNA barcoding (COI, 16S rRNA), and systematics research by Sijad Islam."
 permalink: /research/molecular-biodiversity/
 ---
 

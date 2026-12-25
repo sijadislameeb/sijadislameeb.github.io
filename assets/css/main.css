@@ -532,7 +532,7 @@ p {
 
 .home-hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 152px;
+  grid-template-columns: minmax(0, 1fr) 232px;
   gap: 28px;
   align-items: start;
   margin-bottom: 24px;
@@ -579,6 +579,19 @@ p {
   height: 152px;
   object-fit: cover;
   border: 1px solid var(--rule);
+}
+
+.hero-lab-img {
+  width: 232px;
+  height: 174px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center 25%;
+  border: 1px solid var(--rule);
+}
+
+.hero-figure-lab figcaption {
+  text-align: center;
 }
 
 .hero-figure figcaption {
@@ -1484,6 +1497,17 @@ dialog.search-dialog::backdrop {
   .hero-portrait-img {
     width: 112px;
     height: 112px;
+  }
+
+  .hero-lab-img {
+    width: 100%;
+    max-width: 340px;
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  .hero-figure-lab figcaption {
+    text-align: left;
   }
 
   .route-grid,

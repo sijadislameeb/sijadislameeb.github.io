@@ -6,6 +6,7 @@ parent_url: "/research/"
 breadcrumb: "Wildlife & Conservation Genomics"
 eyebrow: "Research Theme · Ongoing Interests & Future Directions"
 lede: "Applying population genetics and genomic tools to characterize genetic diversity, population structure, and connectivity for biodiversity conservation."
+description: "Wildlife and conservation genomics interests of Sijad Islam: genetic diversity, population structure, habitat connectivity, and biodiversity conservation."
 permalink: /research/conservation-genomics/
 ---
 

@@ -4,6 +4,7 @@ title: "Academic CV"
 breadcrumb: "CV"
 eyebrow: "Curriculum Vitae"
 lede: "Education, research experience, publications, teaching, awards, service, and technical skills."
+description: "Academic Curriculum Vitae of Sijad Islam, PhD Student in Ecology and Evolutionary Biology at Texas A&M University, with downloadable PDF."
 permalink: /cv/
 ---
 

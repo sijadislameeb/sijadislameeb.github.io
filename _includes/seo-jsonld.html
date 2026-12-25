@@ -7,18 +7,26 @@
       "@type": "WebSite",
       "@id": "{{ site.url }}/#website",
       "url": "{{ site.url }}/",
-      "name": "{{ site.title }}",
+      "name": "Sijad Islam — Ecology & Evolutionary Biology",
       "description": {{ site.description | jsonify }},
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "{{ site.url }}/#person"
+      }
     },
     {
       "@type": "Person",
       "@id": "{{ site.url }}/#person",
       "name": "{{ site.author.name }}",
+      "givenName": "Sijad",
+      "familyName": "Islam",
       "jobTitle": "{{ site.author.position }}",
+      "description": "PhD Student in Ecology and Evolutionary Biology at Texas A&M University researching population genomics, invasion genomics, conservation genetics, molecular systematics, and biodiversity conservation.",
+      "image": "{{ '/assets/images/sijad-islam-lab.jpg' | absolute_url }}",
       "affiliation": {
         "@type": "CollegeOrUniversity",
-        "name": "{{ site.author.institution }}"
+        "name": "{{ site.author.institution }}",
+        "url": "https://www.tamu.edu/"
       },
       "alumniOf": [
         {
@@ -26,14 +34,25 @@
           "name": "Jahangirnagar University"
         }
       ],
+      "knowsAbout": [
+        "Population genomics",
+        "Invasion genomics",
+        "Conservation genetics",
+        "Evolutionary biology",
+        "Molecular systematics",
+        "Biodiversity conservation",
+        "DNA barcoding"
+      ],
       "email": "mailto:{{ site.author.email }}",
       "url": "{{ site.url }}/",
+      "mainEntityOfPage": "{{ site.url }}/",
       "sameAs": [
-        "{{ site.author.orcid }}",
         "{{ site.author.google_scholar }}",
+        "{{ site.author.orcid }}",
         "{{ site.author.linkedin }}",
         "{{ site.author.github }}",
-        "{{ site.author.researchgate }}"
+        "{{ site.author.researchgate }}",
+        "{{ site.author.tamu_profile }}"
       ]
     }
   ]
@@ -45,16 +64,19 @@
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": {{ page.title | jsonify }},
-  "description": {{ page.description | default: page.excerpt | strip_html | jsonify }},
+  "description": {{ page.description | default: page.subtitle | default: page.excerpt | strip_html | jsonify }},
   "datePublished": "{{ page.date | date_to_xmlschema }}",
   "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
+  {% if page.image %}"image": "{{ page.image | absolute_url }}",{% endif %}
   "author": {
     "@type": "Person",
+    "@id": "{{ site.url }}/#person",
     "name": "{{ page.author | default: site.author.name }}",
     "url": "{{ site.url }}/about/"
   },
   "publisher": {
     "@type": "Person",
+    "@id": "{{ site.url }}/#person",
     "name": "{{ site.author.name }}",
     "url": "{{ site.url }}/"
   },

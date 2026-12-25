@@ -3,6 +3,7 @@ layout: page
 title: "Contact"
 eyebrow: "Correspondence & Academic Profiles"
 lede: "Welcome inquiries regarding research collaboration, population and conservation genomics, teaching, and science communication."
+description: "Contact Sijad Islam at Texas A&M University (sijad_islam@tamu.edu) and connect via Google Scholar, ORCID, LinkedIn, GitHub, and ResearchGate."
 permalink: /contact/
 ---
 

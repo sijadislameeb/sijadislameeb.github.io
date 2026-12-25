@@ -3,6 +3,7 @@ layout: page
 title: "Research"
 eyebrow: "Research Program"
 lede: "Investigating biological invasions, genetic connectivity, and biodiversity using molecular ecology, population genomics, and phylogenetic systematics."
+description: "Research program of Sijad Islam at Texas A&M University: invasion and population genomics, wildlife conservation genomics, and molecular systematics."
 permalink: /research/
 ---
 

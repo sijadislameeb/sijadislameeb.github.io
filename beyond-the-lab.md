@@ -3,6 +3,7 @@ layout: page
 title: "Beyond the Lab"
 eyebrow: "Science Communication Blog"
 lede: "Evolution in Action, Told Through Surprising Animals."
+description: "Beyond the Lab — science communication blog by Sijad Islam exploring evolution, genetics, biodiversity, and conservation through evidence-based animal stories."
 permalink: /beyond-the-lab/
 ---
 

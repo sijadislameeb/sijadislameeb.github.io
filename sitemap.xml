@@ -4,20 +4,20 @@ permalink: /sitemap.xml
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  {% for p in site.pages %}
-    {% if p.url != '/404.html' and p.url != '/search-index.json' and p.url != '/sitemap.xml' and p.url != '/robots.txt' and p.url != '/llms.txt' and p.url != '/feed.xml' and p.url != '/assets/css/main.css' %}
-      {% unless p.url contains '/assets/' %}
+{%- for p in site.pages -%}
+  {%- if p.url != '/404.html' and p.url != '/search-index.json' and p.url != '/sitemap.xml' and p.url != '/robots.txt' and p.url != '/llms.txt' and p.url != '/feed.xml' and p.url != '/assets/css/main.css' -%}
+    {%- unless p.url contains '/assets/' %}
   <url>
     <loc>{{ p.url | replace: 'index.html', '' | absolute_url }}</loc>
     <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
   </url>
-      {% endunless %}
-    {% endif %}
-  {% endfor %}
-  {% for post in site.posts %}
+    {%- endunless -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- for post in site.posts %}
   <url>
     <loc>{{ post.url | absolute_url }}</loc>
-    <lastmod>{{ post.date | date_to_xmlschema }}</lastmod>
+    <lastmod>{{ post.last_modified_at | default: post.date | date_to_xmlschema }}</lastmod>
   </url>
-  {% endfor %}
+{%- endfor %}
 </urlset>

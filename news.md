@@ -3,6 +3,7 @@ layout: page
 title: "News and Updates"
 eyebrow: "Milestones · Publications · Teaching · Outreach"
 lede: "Academic updates, publications, teaching activities, leadership roles, and science communication."
+description: "News, publications, teaching updates, and academic milestones from Sijad Islam at Texas A&M University."
 permalink: /news/
 ---
 

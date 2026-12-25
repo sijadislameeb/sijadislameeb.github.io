@@ -1,7 +1,9 @@
 ---
 layout: default
 title: "Home"
-description: "Sijad Islam — PhD Student in Ecology and Evolutionary Biology at Texas A&M University. Research in population genomics, invasion genomics, conservation genetics, and molecular systematics."
+description: "Sijad Islam, PhD Student in Ecology and Evolutionary Biology at Texas A&M University. Population genomics, invasion genomics, and conservation genetics."
+image: "/assets/images/sijad-islam-lab.jpg"
+image_alt: "Sijad Islam conducting laboratory research."
 ---
 <p class="crumb">
   <span class="tamu-tag">Texas A&amp;M University</span>
@@ -22,9 +24,9 @@ description: "Sijad Islam — PhD Student in Ecology and Evolutionary Biology at
     </p>
   </div>
 
-  <figure class="hero-figure">
-    <img class="hero-portrait-img" src="{{ '/assets/images/sijad-islam-portrait.jpg' | relative_url }}" alt="Sijad Islam during ecological fieldwork" loading="eager">
-    <figcaption>Sijad Islam · Fieldwork</figcaption>
+  <figure class="hero-figure hero-figure-lab">
+    <img class="hero-lab-img" src="{{ '/assets/images/sijad-islam-lab.jpg' | relative_url }}" alt="Sijad Islam conducting laboratory research." width="800" height="600" loading="eager">
+    <figcaption>Sijad Islam · Laboratory research</figcaption>
   </figure>
 </header>
 

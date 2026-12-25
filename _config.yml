@@ -22,7 +22,11 @@ author:
   github: "https://github.com/sijadislameeb"
   researchgate: "https://www.researchgate.net/profile/Sijad-Islam"
   tamu_profile: "https://eeb.tamu.edu/people/eeb-students/"
-  og_image: "/assets/images/coast.webp"
+  og_image: "/assets/images/sijad-islam-lab.jpg"
+  og_image_alt: "Sijad Islam conducting laboratory research."
+
+# Optional Google Search Console HTML tag verification token
+google_site_verification: ""
 
 # Zero additional plugins for GitHub Pages native compatibility
 plugins: []

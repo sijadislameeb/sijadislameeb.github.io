@@ -4,6 +4,7 @@ title: "About Me"
 breadcrumb: "About"
 eyebrow: "Biography · Education · Research Interests"
 lede: "PhD student in Ecology and Evolutionary Biology at Texas A&M University, integrating molecular ecology, population genomics, and evolutionary biology."
+description: "About Sijad Islam, PhD Student in Ecology and Evolutionary Biology at Texas A&M University (BSc and MSc Zoology, Jahangirnagar University)."
 permalink: /about/
 ---
 
